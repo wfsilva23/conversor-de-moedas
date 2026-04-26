@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+    <title>Conversor de Moedas</title>
+</head>
+
+<body>
+
+    <div class="video-background">
+        <video autoplay loop muted playsinline>
+            <source src="./assets/galaxia.mp4" type="video/mp4">
+        </video>
+    </div>
+    <img id="logo" src="./assets/bitcoin.gif" alt="logo-maos-pegando-dinheiro">
+
+    <section>
+        <label>
+            <p>Converter <b>de</b></p>
+            <select>
+                <option value="real">R$ <b>Real Brasileiro</b></option>
+            </select>
+
+            <p>Converter <b>para</b></p>
+            <select class="currency-select">
+                <option value="dolar">US$ <b>Dólar Americano</b></option>
+                <option value="euro">€ <b>Euro</b></option>
+                <option value="libra">£ <b>Libra Esterlina</b></option>
+                <option value="bitcoin">₿ <b>Bitcoin</b></option>
+            </select>
+        </label>
+
+        <label>
+            <p>Valor</p>
+            <input class="input-currency" type="text" placeholder="Digite o valor">
+
+            <button class="convert-button">Converter</button>
+
+            <section id="bandeiras">
+
+                <div class="currency-box" >
+                    <img src="./assets/brasil.png" alt="bandeira-brasil">
+                    <p class="currency">Real</p>
+                    <p class="currency-value-to-converty">R$ 0.00</p>
+                </div>
+
+                <img id="seta" src="./assets/Seta.png" alt="seta-apontando-para-baixo">
+
+                <div class="currency-box">
+                    <img  class="currency-img" src="./assets/USA.png" alt="bandeira-estados-unidos">
+                    <p class="currency" id="currency-name">Dolar</p>
+                    <p class="currency-value">US$ 0.00</p>
+                </div>
+
+            </section>
+        </label>
+    </section>
+
+
+
+
+</body>
+<script src="./script.js"></script>
+</html>
